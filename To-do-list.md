@@ -4,4 +4,4 @@
 
 * ~~Prerequisites~~ Mostly DONE, setting the course prereq remaining.
 
-* Waiting list in maximum enrollment for a course
+* ~~Waiting list in maximum enrollment for a course~~ DONE!
