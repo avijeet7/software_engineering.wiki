@@ -41,7 +41,7 @@ Course Registration System is currently using Django 1.8.6 and Django Rest Frame
        mysqladmin create DB_NAME -u USERNAME -p 
    ```
 
-9. Edit this settings.py file and add information of database name, username, password etc.
+9. Edit this settings.py file present in "/software_engineering/test1/" and add information of database name, username, password etc. in the relevant places (located at the end of the file).
 
 
 10. Create tables using django build-in command.
@@ -51,9 +51,8 @@ Course Registration System is currently using Django 1.8.6 and Django Rest Frame
 
 11. Run the Django server.
    ```bash
-       ./manage.py runserver 127.0.0.1:9000  
+       ./manage.py runserver
    ```
- 
  This runs the server in port 9000
 
 From now on, whenever you want to run the Django server, just activate virtualenv and use this runserver command.
