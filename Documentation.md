@@ -12,7 +12,7 @@ Course Registration System is currently using Django 1.8.6 and Django Rest Frame
        sudo pip install virtualenv
    ```
 
-2. Make a virtual environment: inside this, you can install all the python softwares (like django).
+2. Create a folder for the setup and make a virtual environment: inside this, you can install all the python softwares (like django).
    ```bash
        virtualenv venv
    ```
