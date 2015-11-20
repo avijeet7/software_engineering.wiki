@@ -48,6 +48,7 @@ Course Registration System is currently using Django 1.8.6 and Django Rest Frame
    ```bash
        ./manage.py migrate  
    ```
+NOTE: The migrate command might fail once, please try to migrate twice so that the migrations as well as the updates in the migrations are correctly applied.
 
 11. Run the Django server.
    ```bash
